@@ -1,0 +1,20 @@
+{
+    "advertisement": {
+        "interstitial": {
+            "preloadOnStart": "level_end",
+            "placementFallback": "level_end",
+            "placements": [
+                { "id": "level_end" }
+            ]
+        },
+        "rewarded": {
+            "preloadOnStart": "revive",
+            "placementFallback": "revive",
+            "placements": [
+                { "id": "revive" },
+                { "id": "double_coins" },
+                { "id": "free_spin" }
+            ]
+        }
+    }
+}
